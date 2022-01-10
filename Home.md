@@ -1,4 +1,4 @@
-## datt2300-x and datt2300-y
+## datt2300-2 and datt2300-3
 ### [repo](https://github.com/n1ckfg/datt2300-2022w)
 * [[Week 1]]
 * [[Week 2]]
