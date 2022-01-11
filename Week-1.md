@@ -1,0 +1,1 @@
+* In Tabletop Simulator, the host can right-click on a player name and choose <b>Promote Player</b> to give them editing privileges.
