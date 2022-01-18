@@ -1,3 +1,4 @@
+## Common Flowchart Symbols 
 **Circle:** Represents the start and end of the process.
 
 **Arrow:** Represents the direction of cause and effect within the process.
