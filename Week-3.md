@@ -1,5 +1,4 @@
-<pre>
-https://www.youtube.com/watch?v=fAbnMuiR734
+<a href="https://www.youtube.com/watch?v=fAbnMuiR734">https://www.youtube.com/watch?v=fAbnMuiR734</a>
 
 Hello and welcome to "How to Play Liar's Dice." presented by gathertogethergames.com. 
 
@@ -22,4 +21,3 @@ RULES REVIEW
 A player that gets challenged and does not make their bet loses a die. Here Green challenged Red's bet of six sixes. There are only five sixes, so Red loses a die. If your roll results in a die stacked on another die, reroll all your dice.
 
 That wraps up how to play Liar's Dice. If you found this video helpful, give it a thumbs-up and get more game tutorials by subscribing to our channel, Gather Together Games. Thanks for watching.
-</pre>
