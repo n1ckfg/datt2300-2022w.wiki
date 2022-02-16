@@ -1,4 +1,4 @@
-![](https://fox-gieg.com/tutorials/tut-images/zone_of_dismay.png)
+[[https://fox-gieg.com/tutorials/tut-images/zone_of_dismay.png]]
 
 ## Popular game engine options
 * Twine https://twinery.org
