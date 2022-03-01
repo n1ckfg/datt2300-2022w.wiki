@@ -31,3 +31,7 @@ Auctions (bidding)
 Deception, secrets and bluffing (competition over information resources)
 
 Grouping (can be dynamic, e.g. “ganging up”)
+
+## More game engine ideas
+* GB Studio: https://www.gbstudio.dev 
+* Greenfoot: https://www.greenfoot.org/door
