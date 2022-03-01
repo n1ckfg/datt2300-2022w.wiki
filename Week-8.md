@@ -36,3 +36,5 @@ Grouping (can be dynamic, e.g. “ganging up”)
 * GB Studio: https://www.gbstudio.dev 
 * Greenfoot: https://www.greenfoot.org
 * Inform 7: http://inform7.com
+* Egret: https://github.com/egret-labs/egret-core
+* Pico-8: https://www.lexaloffle.com/pico-8.php
