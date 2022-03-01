@@ -34,4 +34,5 @@ Grouping (can be dynamic, e.g. “ganging up”)
 
 ## More game engine ideas
 * GB Studio: https://www.gbstudio.dev 
-* Greenfoot: https://www.greenfoot.org/door
+* Greenfoot: https://www.greenfoot.org
+* Inform 7: http://inform7.com
